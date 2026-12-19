@@ -97341,5 +97341,59 @@
     "jobCount": 134,
     "discoveredDate": "2026-11-21",
     "enriched": true
+  },
+  {
+    "id": "evolution-usa",
+    "name": "Evolution USA",
+    "logo": "",
+    "website": "",
+    "hq": "Pittsburgh, PA",
+    "stage": "CompanyStage.SeriesA",
+    "problems": [
+      "ProblemDomain.RoboticsFoundation"
+    ],
+    "techStack": [],
+    "products": [],
+    "jobs": [],
+    "description": "Auto-discovered US robotics company working in robotics / AI platform. Based in Pittsburgh, PA. Profile built from live job postings — visit their website for full details.",
+    "jobCount": 2,
+    "discoveredDate": "2026-12-19",
+    "enriched": true
+  },
+  {
+    "id": "mecka",
+    "name": "Mecka",
+    "logo": "",
+    "website": "",
+    "hq": "San Francisco, CA",
+    "stage": "CompanyStage.SeriesA",
+    "problems": [
+      "ProblemDomain.RoboticsFoundation"
+    ],
+    "techStack": [],
+    "products": [],
+    "jobs": [],
+    "description": "Auto-discovered US robotics company working in robotics / AI platform. Based in San Francisco, CA. Profile built from live job postings — visit their website for full details.",
+    "jobCount": 2,
+    "discoveredDate": "2026-12-19",
+    "enriched": true
+  },
+  {
+    "id": "nexteer-automotive",
+    "name": "Nexteer Automotive",
+    "logo": "",
+    "website": "",
+    "hq": "Saginaw, MI",
+    "stage": "CompanyStage.SeriesA",
+    "problems": [
+      "ProblemDomain.RoboticsFoundation"
+    ],
+    "techStack": [],
+    "products": [],
+    "jobs": [],
+    "description": "Auto-discovered US robotics company working in robotics / AI platform. Based in Saginaw, MI. Profile built from live job postings — visit their website for full details.",
+    "jobCount": 2,
+    "discoveredDate": "2026-12-19",
+    "enriched": true
   }
 ]
